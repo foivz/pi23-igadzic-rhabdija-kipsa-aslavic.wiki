@@ -22,4 +22,7 @@ Kako bismo postigli ciljeve i osigurali kvalitetni razvoj projekta, odlučili sm
 
 Terminski plan aplikacije „CoffeeApp“ izrađen je u aplikaciji Microsoft Project Professional 2019. Izrada projekta započeta je 20. ožujka 2023. godine. Članovi izrade projekta su: Robert Habdija, Andrija Slavić, Karlo Ipša, Ivan Gadžić. Omogućavanje uspješne provedbe projekta potrebni su osobna računala i printeri. Trenutno tim pi23-igadzic-rhabdija-kipsa-aslavic raspolaže sa tri osobna računala koji omogućavaju paralelan rad u svrhu izvršavanja radova. Raspodjela zadataka većinom se izvršava temeljem online sastanaka, kako bi se stvorila efikasnost u korištenju vremena. Kako bi projekt bio isporučen u određenom roku radno vrijeme radnih kolega je 30-35 sati tjedno što je otprilike sedam sati tjedno od ponedjeljka do petka. Radno vrijeme nije striktno određeno, tako su moguće varijacije radnog vremena u određenim danima. 
 
+***
+
+# Proračun projekta
 
