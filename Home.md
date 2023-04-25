@@ -64,7 +64,11 @@ Glavni konobar i administrator mogu voditi uvid u inventuru, odnosno imaju trenu
 * HTML Help workshop
 * Visual Studio 2019/2022
 
-Sadržaj
+***
 
-[Projektna dokumentacija](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/wiki/Projektna-dokumentacija)
+# Sadržaj
+
+## [Projektna dokumentacija](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/wiki/Projektna-dokumentacija)
+
+## [Tehnička dokumentacija](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/wiki/Tehni%C4%8Dka-dokumentacija)
 
