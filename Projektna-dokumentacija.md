@@ -46,3 +46,7 @@ Slika "Task cost overview" prikazuje fazne troškove izrade projekta
 ![](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/Task%20cost%20overview.png)
 
 Ukupna cijena izrade projekta iznosi 7 500,00 EUR bez PDV-a. Prilikom dodavanja PDV-a ukupna cijena izrade aplikacije iznosi 9 375,00 EUR. 
+
+***
+
+[Ponuda je dostupna na ovoj poveznici](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_-_ponuda.pdf)
