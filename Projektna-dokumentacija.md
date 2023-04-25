@@ -16,12 +16,6 @@ Slika 1. PDCA dijagram
 
 Kako bismo postigli ciljeve i osigurali kvalitetni razvoj projekta, odlučili smo samu izradu projekta podijeliti na faze, pri čemu ćemo koristiti neku od metodika razvoja. Metodiku za koju smo se odlučiji je Djelomično Inkrementalni Model, koji bi, nakon samog istraživanja, bio pogodan za našu aplikaciju za kafić. Odlučili smo se za navedenu metodiku, jer sadržava sve prednosti vodootpadnog modela i potpuno inkrementalnog modela, te u isto vrijeme anulira sve njihove nedostatke. Djelomično inkrementalni model stavlja fokus na postupno uvođenje funkcionalnosti u proizvod, dok se PDCA metoda može primjenjivati tokom svake faze djelomično inkrementalnog modela i na taj način se osigura da se procesi i proizvod stalno poboljšavaju. 
 
-***
-
-# Terminski plan projekta 
-
-Terminski plan aplikacije „CoffeeApp“ izrađen je u aplikaciji Microsoft Project Professional 2019. Izrada projekta započeta je 20. ožujka 2023. godine. Članovi izrade projekta su: Robert Habdija, Andrija Slavić, Karlo Ipša, Ivan Gadžić. Omogućavanje uspješne provedbe projekta potrebni su osobna računala i printeri. Trenutno tim pi23-igadzic-rhabdija-kipsa-aslavic raspolaže sa tri osobna računala koji omogućavaju paralelan rad u svrhu izvršavanja radova. Raspodjela zadataka većinom se izvršava temeljem online sastanaka, kako bi se stvorila efikasnost u korištenju vremena. Kako bi projekt bio isporučen u određenom roku radno vrijeme radnih kolega je 30-35 sati tjedno što je otprilike sedam sati tjedno od ponedjeljka do petka. Radno vrijeme nije striktno određeno, tako su moguće varijacije radnog vremena u određenim danima. 
-
 Početkom faze djelomično inkrementalnog modela može se promijeniti Planiranje (eng. Plan) pomoću čega možemo osigurati da su ciljevi jasni i zahtjevi definirani. Nadalje, tijekom faze razvoja primjenjuje se Izvođenje (eng. Do) da se osigura da se rad izvodi u skladu sa zahtjevima i standardima, te se usput izgjegavaju moguće greške. Nakon prolaska kroz svaku fazu djelomično inkrementalnog modela, primjenjuje se metoda Provjere (eng. Check) kako bi provjerili je su li postignuti ciljevi i jesu li zahtjevi zadovoljeni. Temeljem toga možemo odlući da li možemo nastaviti sa sljedećom fazom ili će doći do nekih potrebnih promjena u planu. I za kraj, nakon svake provedene faze djelomično inkrementalnog modela, primjenjuje se metoda Akcija (eng. Act) kako bi uveli poboljšanja na temelju dobivenih rezultata.
 
 <p align="center">
@@ -30,6 +24,13 @@ Početkom faze djelomično inkrementalnog modela može se promijeniti Planiranje
 <p align="center">
 Slika 2. Djelomično inkrementalni model - preuzeto iz materijala od Prof.dr.sc.Vjeran Strahonja
 </p>
+
+***
+
+# Terminski plan projekta 
+
+Terminski plan aplikacije „CoffeeApp“ izrađen je u aplikaciji Microsoft Project Professional 2019. Izrada projekta započeta je 20. ožujka 2023. godine. Članovi izrade projekta su: Robert Habdija, Andrija Slavić, Karlo Ipša, Ivan Gadžić. Omogućavanje uspješne provedbe projekta potrebni su osobna računala i printeri. Trenutno tim pi23-igadzic-rhabdija-kipsa-aslavic raspolaže sa tri osobna računala koji omogućavaju paralelan rad u svrhu izvršavanja radova. Raspodjela zadataka većinom se izvršava temeljem online sastanaka, kako bi se stvorila efikasnost u korištenju vremena. Kako bi projekt bio isporučen u određenom roku radno vrijeme radnih kolega je 30-35 sati tjedno što je otprilike sedam sati tjedno od ponedjeljka do petka. Radno vrijeme nije striktno određeno, tako su moguće varijacije radnog vremena u određenim danima. 
+
 
 ***
 
