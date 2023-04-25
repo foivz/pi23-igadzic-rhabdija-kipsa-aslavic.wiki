@@ -68,7 +68,7 @@ Glavni konobar i administrator mogu voditi uvid u inventuru, odnosno imaju trenu
 
 # Sadržaj
 
-## [Projektna dokumentacija](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/wiki/Projektna-dokumentacija)
+### [Projektna dokumentacija](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/wiki/Projektna-dokumentacija)
 
-## [Tehnička dokumentacija](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/wiki/Tehni%C4%8Dka-dokumentacija)
+### [Tehnička dokumentacija](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/wiki/Tehni%C4%8Dka-dokumentacija)
 
