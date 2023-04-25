@@ -11,7 +11,9 @@ Prije samog razvoja projekta i izrade aplikacije za kafiće, na sastanku je dogo
  <img width="40%" src="https://user-images.githubusercontent.com/78971394/234374715-68b359ff-a700-4f57-a8a4-7fe74550b27d.jpg" alt="PDCA">
 </p>
 <p align="center">
-PDCA dijagram.
+Slika 1. PDCA dijagram
 </p>
+
+Kako bismo postigli ciljeve i osigurali kvalitetni razvoj projekta, odlučili smo samu izradu projekta podijeliti na faze, pri čemu ćemo koristiti neku od metodika razvoja. Metodiku za koju smo se odlučiji je Djelomično Inkrementalni Model, koji bi, nakon samog istraživanja, bio pogodan za našu aplikaciju za kafić. Odlučili smo se za navedenu metodiku, jer sadržava sve prednosti vodootpadnog modela i potpuno inkrementalnog modela, te u isto vrijeme anulira sve njihove nedostatke. Djelomično inkrementalni model stavlja fokus na postupno uvođenje funkcionalnosti u proizvod, dok se PDCA metoda može primjenjivati tokom svake faze djelomično inkrementalnog modela i na taj način se osigura da se procesi i proizvod stalno poboljšavaju. 
 
 
