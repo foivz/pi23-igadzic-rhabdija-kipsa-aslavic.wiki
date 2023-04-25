@@ -16,7 +16,7 @@ Mentor: Marko Mijač
 ***
 
 
-# Opis Aplikacije 
+## Opis Aplikacije 
 
 Projekt je orijentiran da u jednostavnom korisničkom sučelju pružamo mogućnost registracije i prijave korisnika, kojima se također generira QR kod s kojim se mogu uvijek prijaviti u aplikaciju. Kupcima će biti izbačen katalog pića koje žele naručiti za stolom koje sjede. Narudžba dolazi do konobara koji je prima i pruža uslugu kupcima. Administrator uvijek ima uvid u korisnike i zaposlenike koji trenutno rade i može kreirati raspored za sljedeći tjedan za zaposlenike. Zaposlenik kojemu bude dodijeljena uloga "Glavnog konobara" imati će mogućnost naručivanje robe koja je na manjku zaliha. Registrirani korisnici će imati mogućnost rezerviranja stola na posebnim događajima, također imaju mogućnost i kupnju karte za posebne događaje. Članski korisnici će dobiti obavijesti o novim promocijama putem "CoffeeApp" aplikacije, kako bi uvijek mogli znati koje su aktualne promocije. Aplikacija "CoffeeApp" obuhvaća nekoliko funkcionalnosti: 
 
@@ -66,7 +66,7 @@ Glavni konobar i administrator mogu voditi uvid u inventuru, odnosno imaju trenu
 
 ***
 
-# Sadržaj
+## Sadržaj
 
 ### [Projektna dokumentacija](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/wiki/Projektna-dokumentacija)
 
