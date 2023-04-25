@@ -49,6 +49,6 @@ Ukupna cijena izrade projekta iznosi 7 500,00 EUR bez PDV-a. Prilikom dodavanja 
 
 ***
 
-## [Ponuda je dostupna na ovoj poveznici](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_-_ponuda.pdf)
+# [Ponuda je dostupna na ovoj poveznici](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_-_ponuda.pdf)
 
-## [Pravilnik ](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_-_ponuda.pdf)
+# [Pravilnik ](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_-_ponuda.pdf)
