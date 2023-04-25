@@ -8,7 +8,7 @@ Prije samog razvoja projekta i izrade aplikacije za kafiće, na sastanku je dogo
 
 
 <p align="center">
- <img width="70%" src="https://user-images.githubusercontent.com/78971394/234374715-68b359ff-a700-4f57-a8a4-7fe74550b27d.jpg" alt="PDCA">
+ <img width="40%" src="https://user-images.githubusercontent.com/78971394/234374715-68b359ff-a700-4f57-a8a4-7fe74550b27d.jpg" alt="PDCA">
 </p>
 <p align="center">
 Slika 1. PDCA dijagram
@@ -25,7 +25,7 @@ Terminski plan aplikacije „CoffeeApp“ izrađen je u aplikaciji Microsoft Pro
 Početkom faze djelomično inkrementalnog modela može se promijeniti Planiranje (eng. Plan) pomoću čega možemo osigurati da su ciljevi jasni i zahtjevi definirani. Nadalje, tijekom faze razvoja primjenjuje se Izvođenje (eng. Do) da se osigura da se rad izvodi u skladu sa zahtjevima i standardima, te se usput izgjegavaju moguće greške. Nakon prolaska kroz svaku fazu djelomično inkrementalnog modela, primjenjuje se metoda Provjere (eng. Check) kako bi provjerili je su li postignuti ciljevi i jesu li zahtjevi zadovoljeni. Temeljem toga možemo odlući da li možemo nastaviti sa sljedećom fazom ili će doći do nekih potrebnih promjena u planu. I za kraj, nakon svake provedene faze djelomično inkrementalnog modela, primjenjuje se metoda Akcija (eng. Act) kako bi uveli poboljšanja na temelju dobivenih rezultata.
 
 <p align="center">
- <img width="40%" src="https://user-images.githubusercontent.com/78971394/234385751-5a8a5b68-1d03-4b5c-b237-afd8bbe5bb1b.png" alt="Djelomično inkrementalni model">
+ <img width="70%" src="https://user-images.githubusercontent.com/78971394/234385751-5a8a5b68-1d03-4b5c-b237-afd8bbe5bb1b.png" alt="Djelomično inkrementalni model">
 </p>
 <p align="center">
 Slika 2. Djelomično inkrementalni model - preuzeto iz materijala od Prof.dr.sc.Vjeran Strahonja
