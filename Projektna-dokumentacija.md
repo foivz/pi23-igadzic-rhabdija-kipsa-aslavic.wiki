@@ -7,7 +7,7 @@ Prije samog razvoja projekta i izrade aplikacije za kafiće, na sastanku je dogo
 - A (eng. act) - provedba preventivnih radnji
 
 
-<p align="center"
+<p align="center">
  <img width="100%" src="https://user-images.githubusercontent.com/78971394/234374715-68b359ff-a700-4f57-a8a4-7fe74550b27d.jpg" alt="PDCA">
 </p>
 <p align="center">
