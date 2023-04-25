@@ -8,9 +8,10 @@ Prije samog razvoja projekta i izrade aplikacije za kafiće, na sastanku je dogo
 
 
 <p align="center"
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/234371547-be3f9950-90cd-42bd-baa9-19703504a844.jpg" alt="PDCA">
+ <img width="100%" src="![PDCA krug](https://user-images.githubusercontent.com/78971394/234374715-68b359ff-a700-4f57-a8a4-7fe74550b27d.jpg)" alt="PDCA">
 </p>
 <p align="center">
 PDCA dijagram.
 </p>
+
 
