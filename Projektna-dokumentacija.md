@@ -25,4 +25,5 @@ Terminski plan aplikacije „CoffeeApp“ izrađen je u aplikaciji Microsoft Pro
 ***
 
 # Proračun projekta
-
+ 
+Sljedeća slika je prikaz raspodjele projekta na faze i utrošene sate u izradu. Prikazuje se cijena izrade po satu. Izrada ovih faza je korišten program MS Project Professional 2019. 
