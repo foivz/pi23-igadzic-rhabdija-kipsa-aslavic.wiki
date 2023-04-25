@@ -36,3 +36,6 @@ Terminski plan aplikacije „CoffeeApp“ izrađen je u aplikaciji Microsoft Pro
 
 # Proračun projekta
 
+Sljedeća slika prikazuje raspodjelu faza za izrađivanje aplikacije, utrošene sate svakog zaposlenika.
+
+![](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/TaskSheet.png)
