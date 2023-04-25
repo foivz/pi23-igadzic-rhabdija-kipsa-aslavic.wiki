@@ -30,6 +30,36 @@ Projekt je orijentiran da u jednostavnom korisničkom sučelju pružamo mogućno
 ***
 
 
-## Prijava, registracija i kreiranje QR koda
+### Prijava, registracija i kreiranje QR koda
+
+Svakom korisniku aplikacije nudimo kreiranje vlastitog korisničkog računa, konobari dobivaju različite funkcionalnosti od gostiju. Konobari imaju funkcionalnost pregleda narudžbi i izdavanja računa, dok kupci uvid u katalog pića i naručivanje. Korisnik prilikom registracije unosi osnovne podatke o sebi kao što su ime, prezime, e-mail, lozinka), također nakon obavljene registracije korisniku se omogućuje prijava u sustav.
+
+### Pregled kataloga cijena 
+
+Glavni cilj aplikacije je omogućiti gostima uvid u cjenik kafića i naručivanje bez potrebe dolaska konobara do stola. Također može odmah imati uvid u ukupni cijenu naručenih pića. 
+
+### Narudžba kupca
+
+Konobar može dobiti uvid u narudžbu kupca i krenuti u pripremu naručenih pića određenim gostima, smatramo da je puno brže i efikasniji takav pristup radu, kako bi konobarima mogli maknuti prazan hod i mogućnost zaborava narudžbe. 
+
+### Rezerviranje stola i kupnja karte za posebne događaje
+
+Korisnici će moći imati uvid u posebne događaje ako se organiziraju, tako ćemo omogućiti korisnicima kupnju karata za posebne događaje i rezervaciju slobodnih stolova za odabrani događaj. 
+
+### Inventura 
+
+Glavni konobar i administrator mogu voditi uvid u inventuru, odnosno imaju trenutni uvid u stanje zaliha, početnog stanja i koliko je pića prodano. Može otkriti nedostatke na zalihama. 
 
 
+***
+
+## Korištena tehnologija i oprema 
+
+* C# (.NET, WPF)
+* Microsoft SQL Server Management Studio 18 - za pristup i manipulaciju bazom podataka.
+* Visual Paradigm
+* Microsoft Office Word
+* Microsoft Project Professional 2019
+* Balsamiq cloud
+* HTML Help workshop
+* Visual Studio 2019/2022
