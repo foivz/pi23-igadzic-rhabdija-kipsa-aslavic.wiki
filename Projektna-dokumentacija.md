@@ -1,1 +1,12 @@
 # Metodika razvoja
+
+Prije samog razvoja projekta i izrade aplikacije za kafiće, na sastanku je dogovoreno da će se razvoj aplikacije odvijati po demingovim krugom (PDCA metodom). Prema definiciji, Demingov krug je procesni pristup koji je jedan od osnovnih načela upravljanja kvaliteta u skladu s normom ISO 9001, koji se bazira na značajci da je za učinkovito funkcioniranje organizacije potrebno utvrditi njene međusobno povezane randnje (procese) i upravljati njima na jednostavan i učinkovit način. Proces je definiran kao skup aktivnosti koji upotrebljava resurse kako bi inpute pretvorio u outpute. Poduzimaju se sljedeće radnje:
+- P (eng. plan) - planiranje i uspostavljanje ciljeva i procesa koji su nužni za ostvarivanje rezultata
+- D (eng. do) - primjena navedenih procesa
+- C (eng. check) - nadziranje i mjerenje procesa
+- A (eng. act) - provedba preventivnih radnji
+
+
+![PDCA krug](https://user-images.githubusercontent.com/78971394/234371547-be3f9950-90cd-42bd-baa9-19703504a844.jpg)
+
+
