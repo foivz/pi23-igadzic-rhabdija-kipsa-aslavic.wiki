@@ -60,8 +60,7 @@ Glavni konobar i administrator mogu voditi uvid u inventuru, odnosno imaju trenu
 * Visual Paradigm
 * Microsoft Office Word
 * Microsoft Project Professional 2019
-* Balsamiq cloud
-* HTML Help workshop
+* GitHub Desktop 
 * Visual Studio 2019/2022
 
 ***
