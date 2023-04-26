@@ -30,3 +30,50 @@ F09 | Kupnja karata za posebene događaje | Kupcima omogućujemo kupnju karata z
 F10 | Rezervacija stola | Kupac se QR kodom prijavi, dobiva uvid slobodnih stolova koji se mogu rezervirati. 
 F11 | Slanje obavijesti članskim kupcima o novim promocijama | Članski kupci će primati obavijesti o novim promocijama kafića, kako bi uvijek znali koje su aktualne promocije.
 F12 | Inventura | Administrator može provesti inventuru usporedbom prodane robe, trenutnog stanja i početnog, odnosno naručene robe. 
+
+## 1.4 Nefunkcionalni zahtjevi 
+
+Izvedba 
+
+* Aplikacija mora raditi bez iznimka.
+* Brza obrada korisničkih podataka.
+
+Pouzdanost 
+
+* Konobar uvijek ima uvid u aktivne narudžbe. 
+* Korisnici mogu naručiti piće samo preko skeniranog QR koda iz kataloga pića.
+* Glavni konobar uvijek može dorađivati smjene konobara. 
+
+Dizajn 
+
+* User-friendly dizajn - jednostavan dizajn i lako snalaženje u aplikaciji. 
+
+Sigurnost 
+
+* Sigurnost osobnih podataka.
+* Sigurnost prilikom plaćanja u aplikaciji. 
+
+## 1.5 Korisnička dokumentacija
+
+Na početnoj stranici aplikacije CoffeeApp svaki korisnik ima mogućnost izbora kreiranja vlastitog računa sa kojim pristupa aplikaciji, prijave ukoliko je već postojeći korisnik. Tijekom korištenja aplikacije, korisniku se mogu javiti odgovarajuće poruke sustava:
+
+1. Prilikom registracije: 
+
+* "Unos ne može biti prazan!" - Ukoliko prilikom kreiranja korisničkog profila korisnik klikne na gumb za pohraniti podatke, a bilo koje polje unosa (jedno ili više) ostavi prazno. Dakle, sva polja moraju biti popunjena.
+* "Korisnik sa tim username-om već postoji!" - Ukoliko prilikom kreiranja korisničkog profila korisnikov odabran username već postoji u bazi korisnika, ali je korišten od strane drugog korisnika.
+* "Lozinke se ne podudaraju!" - Ukoliko prilikom unosa lozinke u polja Lozinka i Ponovljena lozinka korisnik ne unese istu lozinku. Ova procedura je implementirana iz razloga da korisnik prilikom kreiranja profila obrati pažnju da pažljivo unese lozinku, u slučaju da greškom pritisne krivu tipku ili slično.
+* "E-mail nije odgovarajućeg formata" - Ukoliko korisnik prilikom kreiranja korisničkog profila u polje za e-mail unese neki niz znakova koji nisu odgovarajućeg oblika. (e-mail mora biti u obliku npr. [ivo.ivic@foi.hr](mailto:ivo.ivic@foi.hr)).
+
+2. Prilikom prijave: 
+
+* "Unos ne može biti prazan!" - Ukoliko prilikom prijave u sustav korisnik klikne na gumb za prijavu, a bilo koje polje unosa (jedno ili više) ostavi prazno. Dakle, sva polja moraju biti popunjena.
+* "Korisnik ne postoji!" - Ukoliko prilikom prijave u sustav korisnik klikne na gumb za prijavu, a username koji je unio u polje za username ne postoji u bazi korisnika.
+* "Lozinka nije dobra!" - Ukoliko prilikom prijave u sustav korisnik klikne na gumb za prijavu, a lozinka koju je unio ne odgovara korisniku sa username-eom kojim se pokušava prijaviti.
+
+3. Prilikom kreiranja posebnog događaja: 
+
+* "Datum nije odabran" - Prilikom kreiranja događaja moramo odabrati datum na koji će se određeni događaj izvoditi, također ne možemo odbrati datum poslije trenutnog, odnosno sadašnjeg datuma. 
+
+* "Obaveznost karte nije označena" - Na određeni događaj se može staviti je li karta potrebna ili nije. Kako bi omogućili korisnicima kupnju karte, ako je potrebna. 
+
+* "Naziv događaja mora biti unesen" - Prilikom samog kreiranja događaja moramo reći korisnicima o kakvog se događaju radi, putem malog opisa ili samog naslova događaja. 
