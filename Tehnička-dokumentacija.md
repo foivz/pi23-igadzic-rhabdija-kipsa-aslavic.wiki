@@ -16,8 +16,8 @@ Ovaj dokumente je namijenjen članovima projektnog tima koji su odgovorni za rea
 
 ## 1.3 Funkcionalni zahtjevi
 
-Oznaka | Naziv | Kratki opis | 
------- | ----- | ----------- | 
+Oznaka | Naziv | Kratki opis 
+------ | ----- | -----------  
 F01 | Registracija korisnika | Omogućavamo administratoru da regisitra svoje nove konobare i dodjeljuje svakom konobaru (zaposleniku) korisničko ime i lozinku, također korisnici kojima se nudi usluga biti će generiran QR kod s kojim se mogu prijaviti. 
 F02 | Prijava u aplikaciju | Registrirani korisnici se početkom rada moraju prijaviti u aplikaciju uz pomoć dobivenog korisničkog imena i lozinke, dok se kupci prijavljuju sa dobivenim QR kodom ili unosom korisničkog imena i lozinke.
 F03 | Kreiranje rasporeda za zaposlenike | Glavni konobar će moći krajem svakog tjedna kreirati raspored za zaposlenike kako bi mogli znati koje smjene odrađuje koji zaposlenik. 
