@@ -94,5 +94,10 @@ Slika 1. Arhitektura sustava
 
 PLACEHOLDER
 
-![Use Case](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_UseCase.png)
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_UseCase.png" alt="Use case dijagram">
+</p>
+<p align="center">
+Slika 2. Use case diagram
+</p>
 
