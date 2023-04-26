@@ -80,6 +80,16 @@ Na početnoj stranici aplikacije CoffeeApp svaki korisnik ima mogućnost izbora 
 
 ## 2.1 Arhitektura sustava
 
+Na fotografiji je prikazana arhitektura sustava koja se sastoji od SQL servera, baze podataka (eng. Database), vidljive aplikacije, računala te korisnika (eng. Users). Zahtjevi za korištenje su računalo koje ima instaliran windows te stabilna internet konekcija.
+
+<p align="center">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/234605952-5658c947-1f30-405f-9a00-27d5dd14b282.jpg" alt="Arhitektura sustava">
+</p>
+<p align="center">
+Slika 1. Arhitektura sustava
+</p>
+
+
 ## 2.2 Dijagram slučajeva korištenja 
 
 PLACEHOLDER
