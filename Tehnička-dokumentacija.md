@@ -75,3 +75,9 @@ Na početnoj stranici aplikacije CoffeeApp svaki korisnik ima mogućnost izbora 
 * "Datum nije odabran" - Prilikom kreiranja događaja moramo odabrati datum na koji će se određeni događaj izvoditi, također ne možemo odbrati datum poslije trenutnog, odnosno sadašnjeg datuma. 
 * "Obaveznost karte nije označena" - Na određeni događaj se može staviti je li karta potrebna ili nije. Kako bi omogućili korisnicima kupnju karte, ako je potrebna. 
 * "Naziv događaja mora biti unesen" - Prilikom samog kreiranja događaja moramo reći korisnicima o kakvog se događaju radi, putem malog opisa ili samog naslova događaja. 
+
+# 2. Dizajn sustava aplikacije 
+
+## 2.1 Arhitektura sustava
+
+## 2.2 Dijagram slučajeva korištenja 
