@@ -81,3 +81,8 @@ Na početnoj stranici aplikacije CoffeeApp svaki korisnik ima mogućnost izbora 
 ## 2.1 Arhitektura sustava
 
 ## 2.2 Dijagram slučajeva korištenja 
+
+PLACEHOLDER
+
+![Use Case](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_UseCase.png)
+
