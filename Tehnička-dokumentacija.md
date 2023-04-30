@@ -142,13 +142,19 @@ Funkcionalnost kreiranja rasporeda za zaposlenike se realizira kroz glavnu formu
 Korisnik ima mogućnost pregledavanja kataloga proizvoda pri samom otvaranju. Kroz formu PrikazArtikala je omogućen prikaz kataloga, koji sortira sve artikle prema cijeni.
 
 ### 2.6.1. Dijagram aktivnosti za pregled kataloga proizvoda
-![Meni-aktivnost](https://user-images.githubusercontent.com/78971394/235375537-bfa35ee0-d7e5-491a-a48d-c471c57371e9.jpeg)
+<p align="center">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235375537-bfa35ee0-d7e5-491a-a48d-c471c57371e9.jpeg">
+</p>
 
 ### 2.6.2 Dijagram klasa za pregled kataloga proizvoda
-![Meni-klase](https://user-images.githubusercontent.com/78971394/235375576-f8841294-db03-4057-b2ab-a0375fa2852f.jpeg)
+<p align="center">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235375576-f8841294-db03-4057-b2ab-a0375fa2852f.jpeg">
+</p>
 
 ### 2.6.2 Dijagram slijeda za pregled kataloga proizvoda
-![Meni-slijed](https://user-images.githubusercontent.com/78971394/235375593-54b98670-bc94-48d7-90ea-aca3091fcf63.jpeg)
+<p align="center">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235375593-54b98670-bc94-48d7-90ea-aca3091fcf63.jpeg">
+</p>
 
 
 ## 2.7. F05 - Plaćanje naručenih pića
@@ -247,33 +253,45 @@ Funkcionalnost rezervacije stolaa se realizira kroz jednu formu, repozitorij i k
 </p>
 
 ## 2.13. F11 - Slanje obavijesti članskim kupcima o novim promocijama
-Funkcionalnost dodavanje obavijesti od strane administratora. Obavijesti poprimaju atribute ime, opis te datum i vrijeme objavljivanja obavijesti.
+Funkcionalnost dodavanje obavijesti od strane administratora. Obavijesti poprimaju atribute ime, opis te datum i vrijeme objavljivanja obavijesti te se one kao takve prikazuju administratoru te se šalju korisnicima.
+
 ### 2.13.1. Dijagram aktivnosti za slanje obavijesti članskim kupcima o novim promocijama
 
-![Obavijesti-aktivnost](https://user-images.githubusercontent.com/78971394/235376106-7cc912eb-21e4-4fd1-870c-109da63e4c3c.jpeg)
+<p align="center">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376106-7cc912eb-21e4-4fd1-870c-109da63e4c3c.jpeg">
+</p>
+
 
 ### 2.13.2. Dijagram klasa za slanje obavijesti članskim kupcima o novim promocijama
 
-![Obavijest-klase](https://user-images.githubusercontent.com/78971394/235376112-04aef477-3785-4b88-8d06-4586debed5c2.jpeg)
+<p align="center">
+ <img width="100%" src="(https://user-images.githubusercontent.com/78971394/235376112-04aef477-3785-4b88-8d06-4586debed5c2.jpeg">
+</p>
 
 ### 2.13.3. Dijagram slijeda za slanje obavijesti članskim kupcima o novim promocijama
 
-![Obavijesti-slijed3](https://user-images.githubusercontent.com/78971394/235376343-3611f81b-bb56-4ec2-932f-28a919ba1079.jpeg)
+<p align="center">
+ <img width="100%" src="(https://user-images.githubusercontent.com/78971394/235376343-3611f81b-bb56-4ec2-932f-28a919ba1079.jpeg">
+</p>
 
 ## 2.14. F12 - Inventura
-Zapolenik ima mogućnost upravljanjem inventure. To jest dodavanjem i oduzimanjem proizvoda sa skadišta. Također u skladište je uključena narudžba
+Dodana funkcionalnost gdje zaposlenik ima mogućnost upravljanjem inventure. To jest dodavanjem i oduzimanjem proizvoda sa skadišta. Također u skladište je uključena narudžba
 
 ### 2.14.1 Dijagram aktivnosti za inventuru
 
-![Inventura-aktivnost](https://user-images.githubusercontent.com/78971394/235376391-d9fb5b5f-738a-49e6-aa09-a070fb36a24c.jpeg)
+<p align="center">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376391-d9fb5b5f-738a-49e6-aa09-a070fb36a24c.jpeg">
+</p>
 
 ### 2.14.2 Dijagram klasa za inventuru
 
-![Inventura - klase](https://user-images.githubusercontent.com/78971394/235376408-322f580a-7bca-4674-9344-c1305b2067c0.jpeg)
-
+<p align="center">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376408-322f580a-7bca-4674-9344-c1305b2067c0.jpeg">
+</p>
 
 ### 2.14.3. Dijagram slijeda za inventuru
+<p align="center">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376424-a311b951-73fd-481a-a58b-1dfc9d235766.jpegg">
+</p>
 
-
-![Inventura-slijed](https://user-images.githubusercontent.com/78971394/235376424-a311b951-73fd-481a-a58b-1dfc9d235766.jpeg)
 
