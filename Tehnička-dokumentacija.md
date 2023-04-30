@@ -102,6 +102,8 @@ Slika 2. Use case diagram
 </p>
 
 ## 2.3. F01 - Registracija korisnika
+Funkcionalnost Registracije u aplikaciju se realizira uz pomoć forme za registraciju, autentikatora koji provjerava unesene podatke, repozitorija korisnika koji predstavlja korisnike upisane u bazu podataka te klase Korisnik koja opisuje strukturu jedne instance korisnika. Za registraciju je potrebno upisati točan username i točnu lozinku, nakon čega se provjeravaju unešeni podaci te uloga korisnika. Ukoliko se krivo unesu podaci, prikazuje se poruka o neispravnom unosu te se ponovno moraju točno unijeti podaci za registraciju.
+
 ### 2.3.1. Dijagram aktivnosti za registraciju korisnika
 <p align="center">
 <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/RegistracijaKorisnikaDijagramAktivnosti.png">
@@ -141,6 +143,8 @@ Funkcionalnost kreiranja rasporeda za zaposlenike se realizira kroz glavnu formu
 ### 2.6.2. Dijagram XY za pregled kataloga proizvoda
 
 ## 2.7. F05 - Plaćanje naručenih pića
+Funkcionalnost plaćanja naručenih pića tj. narudžbi se realizira kroz formu Plaćanja Narudžbe, repozitorija narudžbi te klase narudžba koja predstavlja jednu instancu objekta narudžba. Forma prikazuje tablicu aktivnih narudžbi, nakon što korisnik odabere neku od ponuđenih narudžbi omogućava mu se da klikne na gumb Plati narudžbu te se status te narudžbe mijenja iz statusa "aktivno" u "placeno".
+
 ### 2.7.1. Dijagram aktivnosti za plaćanje naručenih pića
 <p align="center">
 <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/Pla%C4%87anjeNarudzbeDijagramAktivnosti.jpg">
@@ -157,6 +161,7 @@ Funkcionalnost kreiranja rasporeda za zaposlenike se realizira kroz glavnu formu
 </p>
 
 ## 2.8. F06 - Upravljanje korisnicima
+Funkcionalnost Upravljanja korisnicima se realizira kroz 5 formi (glavne-Upravljanje korisnicima, forme za raspored, forme za korisnike, te 2 forme za unos/izmjenupodataka od rasporeda/korisnika), 2 repozitorija(jedan za rasporede i jedan za korisnike) i dvije klase(Korisnik, Raspored) koje sluze za instanciraje samih objekata. Na glavnoj formi se odabire želi li se ulaziti u formu za raspored ili u formu za korisnike. Na svakoj od te dvije forme se može vidjeti tablica njihovih objekata te se može otvoriti nova forma za Unos/izmjenu podataka.
 
 ### 2.8.1. Dijagram aktivnosti za upravljanje korisnicima
 <p align="center">
@@ -198,6 +203,7 @@ Glavni konobar i administrator imaju mogućnost pregleda manjkova robe te nabave
 </p>
 
 ## 2.11. F09 - Kupnja karata za posebne događaje
+Funkcionalnost kupnje karata se realizira kroz jednu formu, repozitorij i klasu. Na formi se odabire u tablici jedan od dostupnih događaja za koji se želi kupiti karta, te se klikom na gumb "Kupi kartu" dodaje nova karta u repozitorij karti.
 ### 2.11.1. Dijagram aktivnosti za kupnju karata za posebne događaje
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramAktivnosti.jpg">
@@ -214,6 +220,8 @@ Glavni konobar i administrator imaju mogućnost pregleda manjkova robe te nabave
 </p>
 
 ## 2.12. F10 - Rezervacija stola
+Funkcionalnost rezervacije stolaa se realizira kroz jednu formu, repozitorij i klasu. Na formi se odabire u tablici jedan od dostupnih stolova za koji se želi uzeti rezervacija, te se klikom na gumb "Rezerviraj stol" mijenja status stola iz "dostupno" u "rezervirano".
+
 ### 2.12.1. Dijagram aktivnosti za rezervaciju stola
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/RezervacijaStolaDijagramAktivnosti.jpg">
