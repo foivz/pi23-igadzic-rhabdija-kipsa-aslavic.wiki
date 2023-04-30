@@ -265,14 +265,16 @@ Funkcionalnost dodavanje obavijesti od strane administratora. Obavijesti poprima
 ### 2.13.2. Dijagram klasa za slanje obavijesti članskim kupcima o novim promocijama
 
 <p align="center">
- <img width="100%" src="(https://user-images.githubusercontent.com/78971394/235376112-04aef477-3785-4b88-8d06-4586debed5c2.jpeg">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376778-4fce3798-6437-45e9-9dc6-abbf2272d679.jpeg">
 </p>
+
 
 ### 2.13.3. Dijagram slijeda za slanje obavijesti članskim kupcima o novim promocijama
 
 <p align="center">
- <img width="100%" src="(https://user-images.githubusercontent.com/78971394/235376343-3611f81b-bb56-4ec2-932f-28a919ba1079.jpeg">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376805-177c2c16-549a-419f-a510-444f60e638f9.jpeg">
 </p>
+
 
 ## 2.14. F12 - Inventura
 Dodana funkcionalnost gdje zaposlenik ima mogućnost upravljanjem inventure. To jest dodavanjem i oduzimanjem proizvoda sa skadišta. Također u skladište je uključena narudžba
