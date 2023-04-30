@@ -265,6 +265,7 @@ Zapolenik ima mogućnost upravljanjem inventure. To jest dodavanjem i oduzimanje
 
 ### 2.14.1 Dijagram aktivnosti za inventuru
 
+![Inventura-aktivnost](https://user-images.githubusercontent.com/78971394/235376391-d9fb5b5f-738a-49e6-aa09-a070fb36a24c.jpeg)
 
 ### 2.14.2 Dijagram klasa za inventuru
 
