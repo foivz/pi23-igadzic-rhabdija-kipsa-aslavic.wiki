@@ -140,13 +140,31 @@ Funkcionalnost kreiranja rasporeda za zaposlenike se realizira kroz glavnu formu
 ### 2.6.2. Dijagram XY za pregled kataloga proizvoda
 
 ## 2.7. F05 - Plaćanje naručenih pića
-### 2.7.1. Dijagram XY za plaćanje naručenih pića
-### 2.7.2. Dijagram XY za plaćanje naručenih pića
-
+### 2.7.1. Dijagram aktivnosti za plaćanje naručenih pića
+<p align="center">
+<img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/Pla%C4%87anjeNarudzbeDijagramAktivnosti.jpg">
+</p>
+### 2.7.2. Dijagram klasa za plaćanje naručenih pića
+<p align="center">
+<img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/Pla%C4%87anjeNarudzbeDijagramKlasa.jpg">
+</p>
+### 2.7.3. Dijagram slijeda za plaćanje naručenih pića
+<p align="center">
+<img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/PlacanjeNarudzbeDijagramSlijeda.jpg">
+</p>
 ## 2.8. F06 - Upravljanje korisnicima
-### 2.8.1. Dijagram XY za upravljanje korisnicima
-### 2.8.2. Dijagram XY za upravljanje korisnicima
-
+### 2.8.1. Dijagram aktivnosti za upravljanje korisnicima
+<p align="center">
+<img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/UpravljanjeKorisnicimaDijagramAkivnosti.jpg">
+</p>
+### 2.8.2. Dijagram klasa za upravljanje korisnicima
+<p align="center">
+<img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/UpravljanjeKorisnicimaDijagramKlasa.jpg">
+</p>
+### 2.8.3. Dijagram slijeda za upravljanje korisnicima
+<p align="center">
+<img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/UpravljanjeKorisnicimaDijagramSlijeda.jpg">
+</p>
 ## 2.9. F07 - Narudžba kupca
 Kupac ima mogućnost naručivanja pića kroz formu koja prikazuje katalog trenutno aktivnih pića. Katalog se prikazuje uz pomoć klase repozitorija svih artikla, u kojima su navedeni naziv artikla, jedinična cijena artikla te vrsta artikla. Kupac ima mogućnost odjednom naručiti više istih artikla uz pomoć numeričke kontrole na formi te može naručiti različite artikle koje dodaje u cjelokupnu narudžbu. Dok je kupac spreman naručiti, šalje narudžbu u repozitorij, gdje ju dalje preuzima zaposlenik.
 ### 2.9.1. Dijagram klasa za narudžbu kupca
@@ -172,13 +190,31 @@ Glavni konobar i administrator imaju mogućnost pregleda manjkova robe te nabave
 </p>
 
 ## 2.11. F09 - Kupnja karata za posebne događaje
-### 2.11.1. Dijagram XY za kupnju karata za posebne događaje
-### 2.11.2. Dijagram XY za kupnju karata za posebne događaje
-
+### 2.11.1. Dijagram aktivnosti za kupnju karata za posebne događaje
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramAktivnosti.jpg">
+</p>
+### 2.11.2. Dijagram klasa za kupnju karata za posebne događaje
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramKlasa.jpg">
+</p>
+### 2.11.3. Dijagram slijeda za kupnju karata za posebne događaje
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramSlijeda.jpg">
+</p>
 ## 2.12. F10 - Rezervacija stola
-### 2.12.1. Dijagram XY za rezervaciju stola
-### 2.12.2. Dijagram XY za rezervaciju stola
-
+### 2.12.1. Dijagram aktivnosti za rezervaciju stola
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/RezervacijaStolaDijagramAktivnosti.jpg">
+</p>
+### 2.12.2. Dijagram klasa za rezervaciju stola
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/RezervacijaStolaDijagramKlasa.jpg">
+</p>
+### 2.12.3. Dijagram slijeda za rezervaciju stola
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/RezervacijaStolaDijagramSlijeda.jpg">
+</p>
 ## 2.13. F11 - Slanje obavijesti članskim kupcima o novim promocijama
 ### 2.13.1. Dijagram XY za slanje obavijesti članskim kupcima o novim promocijama
 ### 2.13.2. Dijagram XY za slanje obavijesti članskim kupcima o novim promocijama
