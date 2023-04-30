@@ -107,11 +107,23 @@ Slika 2. Use case diagram
 
 ## 2.4. F02 - Prijava u aplikaciju
 ### 2.4.1. Dijagram klasa za prijavu u aplikaciju
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_Prijava_Class.png">
+</p>
 ### 2.4.2. Dijagram aktivnosti za prijavu u aplikaciju
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_Prijava_Activity.png">
+</p>
 
 ## 2.5. F03 - Kreiranje rasporeda za zaposlenike
 ### 2.5.1. Dijagram klasa za kreiranje rasporeda
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_UnosRasporeda_Class.png">
+</p>
 ### 2.5.2. Dijagram aktivnosti za kreiranje rasporeda
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_UnosRasporeda_Activity.png">
+</p>
 
 ## 2.6. F04 - Pregled kataloga proizvoda
 ### 2.6.1. Dijagram XY za pregled kataloga proizvoda
@@ -127,11 +139,24 @@ Slika 2. Use case diagram
 
 ## 2.9. F07 - Narudžba kupca
 ### 2.9.1. Dijagram klasa za narudžbu kupca
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_NarudzbaKupca_Class.png">
+</p>
+
 ### 2.9.2. Dijagram aktivnosti za narudžbu kupca
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_NarudzbaKupca_Activity.png">
+</p>
 
 ## 2.10. F08 - Prijava manjka robe i narudžba
 ### 2.10.1. Dijagram klasa za prijavu manjka robe i narudžbu
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_PrijavaManjkaNarudzba_Class.png">
+</p>
 ### 2.10.2. Dijagram aktivnosti za prijavu manjka robe i narudžbu
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_PrijavaManjkaNarudzba_Activity.png">
+</p>
 
 ## 2.11. F09 - Kupnja karata za posebne događaje
 ### 2.11.1. Dijagram XY za kupnju karata za posebne događaje
