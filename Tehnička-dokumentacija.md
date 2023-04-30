@@ -258,10 +258,7 @@ Funkcionalnost dodavanje obavijesti od strane administratora. Obavijesti poprima
 
 ### 2.13.3. Dijagram slijeda za slanje obavijesti članskim kupcima o novim promocijama
 
-
-![Obavijesti-slijed(popravak)](https://user-images.githubusercontent.com/78971394/235376192-5f8988d3-d37a-4d90-ab7a-9fb575b375aa.png)
-
-
+![Obavijesti-slijed2](https://user-images.githubusercontent.com/78971394/235376273-b6200337-6a85-4af7-a904-afaac0f0a024.jpeg)
 
 ## 2.14. F12 - Inventura
 Zapolenik ima mogućnost upravljanjem inventure. To jest dodavanjem i oduzimanjem proizvoda sa skadišta. Također u skladište je uključena narudžba
