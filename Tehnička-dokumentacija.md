@@ -139,8 +139,17 @@ Funkcionalnost kreiranja rasporeda za zaposlenike se realizira kroz glavnu formu
 </p>
 
 ## 2.6. F04 - Pregled kataloga proizvoda
-### 2.6.1. Dijagram XY za pregled kataloga proizvoda
-### 2.6.2. Dijagram XY za pregled kataloga proizvoda
+Korisnik ima mogućnost pregledavanja kataloga proizvoda pri samom otvaranju. Kroz formu PrikazArtikala je omogućen prikaz kataloga, koji sortira sve artikle prema cijeni.
+
+### 2.6.1. Dijagram aktivnosti za pregled kataloga proizvoda
+![Meni-aktivnost](https://user-images.githubusercontent.com/78971394/235375537-bfa35ee0-d7e5-491a-a48d-c471c57371e9.jpeg)
+
+### 2.6.2 Dijagram klasa za pregled kataloga proizvoda
+![Meni-klase](https://user-images.githubusercontent.com/78971394/235375576-f8841294-db03-4057-b2ab-a0375fa2852f.jpeg)
+
+### 2.6.2 Dijagram slijeda za pregled kataloga proizvoda
+![Meni-slijed](https://user-images.githubusercontent.com/78971394/235375593-54b98670-bc94-48d7-90ea-aca3091fcf63.jpeg)
+
 
 ## 2.7. F05 - Plaćanje naručenih pića
 Funkcionalnost plaćanja naručenih pića tj. narudžbi se realizira kroz formu Plaćanja Narudžbe, repozitorija narudžbi te klase narudžba koja predstavlja jednu instancu objekta narudžba. Forma prikazuje tablicu aktivnih narudžbi, nakon što korisnik odabere neku od ponuđenih narudžbi omogućava mu se da klikne na gumb Plati narudžbu te se status te narudžbe mijenja iz statusa "aktivno" u "placeno".
@@ -242,5 +251,29 @@ Funkcionalnost rezervacije stolaa se realizira kroz jednu formu, repozitorij i k
 ### 2.13.2. Dijagram XY za slanje obavijesti članskim kupcima o novim promocijama
 
 ## 2.14. F12 - Inventura
-### 2.14.1. Dijagram XY za inventuru
-### 2.14.2. Dijagram XY za inventuru
+Zapolenik ima mogućnost upravljanjem inventure. To jest dodavanjem i oduzimanjem proizvoda sa skadišta. Također u skladište je uključena narudžba
+
+### 2.14.1 Dijagram aktivnosti za inventuru
+![Inventura-aktivnost](https://user-images.githubusercontent.com/78971394/235375643-c31e2941-2f73-478a-98f6-488990d
+
+# 2.14.2 Dijagram klasa za inventuru
+![Obavijest-klase](https://user-images.githubusercontent.com/78971394/235375676-2d60a2cc-1c36-4a27-a54c-2361937a82cc.jpeg)
+780ec.jpeg)
+
+### 2.14.3. Dijagram slijeda za inventuru
+![Obavijesti-slijed](https://user-images.githubusercontent.com/78971394/235375698-c3851ec9-5a10-4c10-82bf-737875a4543c.jpeg)
+
+## 2.15. - Obavijesti
+Kao dodatna mogućnost, uvedeno je dodavanje obavijesti od strane administratora. Obavijesti poprimaju atribute ime, opis te datum i vrijeme objavljivanja obavijesti.
+
+### 2.15.1 Dijagram aktivnosti za obavijesti
+
+![Obavijesti-aktivnost](https://user-images.githubusercontent.com/78971394/235375761-194d46e1-9e06-468a-8e6b-38ad6303ee08.jpeg)
+
+### 2.15.2 Dijagram klasa za obavijesti
+![Obavijest-klase](https://user-images.githubusercontent.com/78971394/235375770-a235b9e2-60f9-4f92-a251-dfaf162f45bf.jpeg)
+
+### 2.15.3 Dijagram slijeda za obavijesti
+![Obavijesti-slijed](https://user-images.githubusercontent.com/78971394/235375784-49b40ab3-87cc-48a7-af5b-cfdf936e81e1.jpeg)
+
+
