@@ -92,7 +92,7 @@ Slika 1. Arhitektura sustava
 
 ## 2.2 Dijagram slučajeva korištenja 
 
-PLACEHOLDER
+U svrhu jasnog prikazivanja funkcionalnosti sustava na način koji je razumljiv korisnicima, izradili smo prikazani dijagram slučajeva korištenja (engl. Use-Case Diagram). Preko dijagrama slučajeva korištenja se opisuje što sustav radi ovisno o perspektivi navedenih uloga, odnosno primarnih učesnika, s lijeve strane dijagrama. Uloge su "Registrirani korisnik", "Konobar", "Glavni konobar" te "Administrator". Svaka uloga ima svoju razinu ovlasti te korisnicima nije bitno kako sustav funkcionira interno. S desne strane dijagrama se nalazi sekundarni učesnik, odnosno baza podataka iz koje se podaci mogu čitati te, ovisno o ulozi, mijenjati i dodavati. Registrirani korisnici mogu pregledati korisničke upute, prijaviti se, generirati QR kod za registraciju, pregledati katalog aktivnih pića, naručiti piće (ili pića), rezervirati stol (ili više njih) te kupiti karte za veće događaje. Konobari samo mogu preuzeti narudžbu kupca, dok glavni konobar može još i kreirati raspored i nabavljati pića ovisno o manjcima na zalihama. Uloga administratora uključuje sve funkcije glavnog konobara te dodatno upravljanje korisnicima, kreiranje većih događaja i inventuru.
 
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_UseCase.png" alt="Use case dijagram">
