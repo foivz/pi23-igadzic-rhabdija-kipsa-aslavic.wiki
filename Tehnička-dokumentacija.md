@@ -118,6 +118,7 @@ Funkcionalnost prijave u aplikaciju se realizira uz pomoć forme za prijavu, aut
 </p>
 
 ## 2.5. F03 - Kreiranje rasporeda za zaposlenike
+Funkcionalnost kreiranja rasporeda za zaposlenike se realizira kroz glavnu formu rasporeda, formu s podacima stavke, repozitorijem stavaka koji predstavlja već unesene stavke rasporeda te klasom StavkaRasporeda koja prikazuje strukturu jedne stavke rasporeda. Glavna forma rasporeda prikazuje tablični pregled dana, smjene i zaposlenika u smjeni te može biti prikazana bilo kojem konobaru. Glavni konobar i administrator imaju ovlasti promjene rasporeda te samo oni mogu pristupiti formi s podacima stavke. Ta se forma otvara prilikom unosa nove stavke rasporeda ili pri promjeni postojeće stavke rasporeda.
 ### 2.5.1. Dijagram klasa za kreiranje rasporeda
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_UnosRasporeda_Class.png">
