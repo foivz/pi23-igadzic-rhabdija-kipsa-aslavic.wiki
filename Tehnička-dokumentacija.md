@@ -157,6 +157,7 @@ Kupac ima mogućnost naručivanja pića kroz formu koja prikazuje katalog trenut
 </p>
 
 ## 2.10. F08 - Prijava manjka robe i narudžba
+Glavni konobar i administrator imaju mogućnost pregleda manjkova robe te nabave robe koje manjka. Forma za manjke robe prikazuje sve artikle kojima je količina na zalihi manja ili jednaka 5 jedinica, te klikom na gumb "Naruči sve" se generira i ispisuje narudžbenica za sve artikle koje je potrebno nabaviti.
 ### 2.10.1. Dijagram klasa za prijavu manjka robe i narudžbu
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_PrijavaManjkaNarudzba_Class.png">
