@@ -258,7 +258,8 @@ Funkcionalnost dodavanje obavijesti od strane administratora. Obavijesti poprima
 
 ### 2.13.3. Dijagram slijeda za slanje obavijesti članskim kupcima o novim promocijama
 
-![Obavijesti-slijed](https://user-images.githubusercontent.com/78971394/235376117-2842f70c-a5f3-493f-aaf9-fbc906bb5bbd.jpeg)
+
+![Obavijesti-slijed(popravak)](https://user-images.githubusercontent.com/78971394/235376192-5f8988d3-d37a-4d90-ab7a-9fb575b375aa.png)
 
 
 
