@@ -247,33 +247,32 @@ Funkcionalnost rezervacije stolaa se realizira kroz jednu formu, repozitorij i k
 </p>
 
 ## 2.13. F11 - Slanje obavijesti članskim kupcima o novim promocijama
-### 2.13.1. Dijagram XY za slanje obavijesti članskim kupcima o novim promocijama
-### 2.13.2. Dijagram XY za slanje obavijesti članskim kupcima o novim promocijama
+Funkcionalnost dodavanje obavijesti od strane administratora. Obavijesti poprimaju atribute ime, opis te datum i vrijeme objavljivanja obavijesti.
+### 2.13.1. Dijagram aktivnosti za slanje obavijesti članskim kupcima o novim promocijama
+
+![Obavijesti-aktivnost](https://user-images.githubusercontent.com/78971394/235376106-7cc912eb-21e4-4fd1-870c-109da63e4c3c.jpeg)
+
+### 2.13.2. Dijagram klasa za slanje obavijesti članskim kupcima o novim promocijama
+
+![Obavijest-klase](https://user-images.githubusercontent.com/78971394/235376112-04aef477-3785-4b88-8d06-4586debed5c2.jpeg)
+
+### 2.13.3. Dijagram slijeda za slanje obavijesti članskim kupcima o novim promocijama
+
+![Obavijesti-slijed](https://user-images.githubusercontent.com/78971394/235376117-2842f70c-a5f3-493f-aaf9-fbc906bb5bbd.jpeg)
+
+
 
 ## 2.14. F12 - Inventura
 Zapolenik ima mogućnost upravljanjem inventure. To jest dodavanjem i oduzimanjem proizvoda sa skadišta. Također u skladište je uključena narudžba
 
 ### 2.14.1 Dijagram aktivnosti za inventuru
-![Inventura-aktivnost](https://user-images.githubusercontent.com/78971394/235375643-c31e2941-2f73-478a-98f6-488990d
 
-# 2.14.2 Dijagram klasa za inventuru
-![Obavijest-klase](https://user-images.githubusercontent.com/78971394/235375676-2d60a2cc-1c36-4a27-a54c-2361937a82cc.jpeg)
-780ec.jpeg)
+
+### 2.14.2 Dijagram klasa za inventuru
+
 
 ### 2.14.3. Dijagram slijeda za inventuru
-![Obavijesti-slijed](https://user-images.githubusercontent.com/78971394/235375698-c3851ec9-5a10-4c10-82bf-737875a4543c.jpeg)
 
-## 2.15. - Obavijesti
-Kao dodatna mogućnost, uvedeno je dodavanje obavijesti od strane administratora. Obavijesti poprimaju atribute ime, opis te datum i vrijeme objavljivanja obavijesti.
 
-### 2.15.1 Dijagram aktivnosti za obavijesti
-
-![Obavijesti-aktivnost](https://user-images.githubusercontent.com/78971394/235375761-194d46e1-9e06-468a-8e6b-38ad6303ee08.jpeg)
-
-### 2.15.2 Dijagram klasa za obavijesti
-![Obavijest-klase](https://user-images.githubusercontent.com/78971394/235375770-a235b9e2-60f9-4f92-a251-dfaf162f45bf.jpeg)
-
-### 2.15.3 Dijagram slijeda za obavijesti
-![Obavijesti-slijed](https://user-images.githubusercontent.com/78971394/235375784-49b40ab3-87cc-48a7-af5b-cfdf936e81e1.jpeg)
 
 
