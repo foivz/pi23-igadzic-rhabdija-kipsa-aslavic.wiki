@@ -110,6 +110,7 @@ Slika 2. Use case diagram
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_Prijava_Class.png">
 </p>
+
 ### 2.4.2. Dijagram aktivnosti za prijavu u aplikaciju
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_Prijava_Activity.png">
@@ -120,6 +121,7 @@ Slika 2. Use case diagram
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_UnosRasporeda_Class.png">
 </p>
+
 ### 2.5.2. Dijagram aktivnosti za kreiranje rasporeda
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_UnosRasporeda_Activity.png">
@@ -153,6 +155,7 @@ Slika 2. Use case diagram
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_PrijavaManjkaNarudzba_Class.png">
 </p>
+
 ### 2.10.2. Dijagram aktivnosti za prijavu manjka robe i narudžbu
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_PrijavaManjkaNarudzba_Activity.png">
