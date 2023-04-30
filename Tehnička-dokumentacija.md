@@ -101,3 +101,50 @@ U svrhu jasnog prikazivanja funkcionalnosti sustava na način koji je razumljiv 
 Slika 2. Use case diagram
 </p>
 
+## 2.3. F01 - Registracija korisnika
+### 2.3.1. Dijagram XY za registraciju korisnika
+### 2.3.2. Dijagram XY za registraciju korisnika
+
+## 2.4. F02 - Prijava u aplikaciju
+### 2.4.1. Dijagram klasa za prijavu u aplikaciju
+### 2.4.2. Dijagram aktivnosti za prijavu u aplikaciju
+
+## 2.5. F03 - Kreiranje rasporeda za zaposlenike
+### 2.5.1. Dijagram klasa za kreiranje rasporeda
+### 2.5.2. Dijagram aktivnosti za kreiranje rasporeda
+
+## 2.6. F04 - Pregled kataloga proizvoda
+### 2.6.1. Dijagram XY za pregled kataloga proizvoda
+### 2.6.2. Dijagram XY za pregled kataloga proizvoda
+
+## 2.7. F05 - Plaćanje naručenih pića
+### 2.7.1. Dijagram XY za plaćanje naručenih pića
+### 2.7.2. Dijagram XY za plaćanje naručenih pića
+
+## 2.8. F06 - Upravljanje korisnicima
+### 2.8.1. Dijagram XY za upravljanje korisnicima
+### 2.8.2. Dijagram XY za upravljanje korisnicima
+
+## 2.9. F07 - Narudžba kupca
+### 2.9.1. Dijagram klasa za narudžbu kupca
+### 2.9.2. Dijagram aktivnosti za narudžbu kupca
+
+## 2.10. F08 - Prijava manjka robe i narudžba
+### 2.10.1. Dijagram klasa za prijavu manjka robe i narudžbu
+### 2.10.2. Dijagram aktivnosti za prijavu manjka robe i narudžbu
+
+## 2.11. F09 - Kupnja karata za posebne događaje
+### 2.11.1. Dijagram XY za kupnju karata za posebne događaje
+### 2.11.2. Dijagram XY za kupnju karata za posebne događaje
+
+## 2.12. F10 - Rezervacija stola
+### 2.12.1. Dijagram XY za rezervaciju stola
+### 2.12.2. Dijagram XY za rezervaciju stola
+
+## 2.13. F11 - Slanje obavijesti članskim kupcima o novim promocijama
+### 2.13.1. Dijagram XY za slanje obavijesti članskim kupcima o novim promocijama
+### 2.13.2. Dijagram XY za slanje obavijesti članskim kupcima o novim promocijama
+
+## 2.14. F12 - Inventura
+### 2.14.1. Dijagram XY za inventuru
+### 2.14.2. Dijagram XY za inventuru
