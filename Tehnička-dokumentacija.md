@@ -142,6 +142,7 @@ Funkcionalnost kreiranja rasporeda za zaposlenike se realizira kroz glavnu formu
 ### 2.8.2. Dijagram XY za upravljanje korisnicima
 
 ## 2.9. F07 - Narudžba kupca
+Kupac ima mogućnost naručivanja pića kroz formu koja prikazuje katalog trenutno aktivnih pića. Katalog se prikazuje uz pomoć klase repozitorija svih artikla, u kojima su navedeni naziv artikla, jedinična cijena artikla te vrsta artikla. Kupac ima mogućnost odjednom naručiti više istih artikla uz pomoć numeričke kontrole na formi te može naručiti različite artikle koje dodaje u cjelokupnu narudžbu. Dok je kupac spreman naručiti, šalje narudžbu u repozitorij, gdje ju dalje preuzima zaposlenik.
 ### 2.9.1. Dijagram klasa za narudžbu kupca
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_NarudzbaKupca_Class.png">
