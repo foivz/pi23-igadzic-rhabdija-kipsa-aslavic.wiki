@@ -269,8 +269,12 @@ Zapolenik ima mogućnost upravljanjem inventure. To jest dodavanjem i oduzimanje
 
 ### 2.14.2 Dijagram klasa za inventuru
 
+![Inventura - klase](https://user-images.githubusercontent.com/78971394/235376408-322f580a-7bca-4674-9344-c1305b2067c0.jpeg)
+
+
 
 ### 2.14.3. Dijagram slijeda za inventuru
+
 
 
 
