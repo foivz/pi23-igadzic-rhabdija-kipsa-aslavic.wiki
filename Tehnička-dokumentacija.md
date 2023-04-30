@@ -102,7 +102,10 @@ Slika 2. Use case diagram
 </p>
 
 ## 2.3. F01 - Registracija korisnika
-### 2.3.1. Dijagram XY za registraciju korisnika
+### 2.3.1. Dijagram aktivnosti za registraciju korisnika
+<p align="center">
+<img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/RegistracijaKorisnikaDijagramAktivnosti.png">
+</p>
 ### 2.3.2. Dijagram XY za registraciju korisnika
 
 ## 2.4. F02 - Prijava u aplikaciju
