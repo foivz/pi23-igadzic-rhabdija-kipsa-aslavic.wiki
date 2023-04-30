@@ -106,6 +106,7 @@ Slika 2. Use case diagram
 ### 2.3.2. Dijagram XY za registraciju korisnika
 
 ## 2.4. F02 - Prijava u aplikaciju
+Funkcionalnost prijave u aplikaciju se realizira uz pomoć forme za prijavu, autentikatora koji provjerava unesene podatke, repozitorija korisnika koji predstavlja korisnike upisane u bazu podataka te klase Korisnik koja opisuje strukturu jedne instance korisnika. Za prijavu je potrebno upisati točan username i točnu lozinku, nakon čega se provjeravaju unešeni podaci te uloga korisnika. Ukoliko se krivo unesu podaci, prikazuje se poruka o neispravnom unosu te se ponovno moraju točno unijeti podaci za prijavu.
 ### 2.4.1. Dijagram klasa za prijavu u aplikaciju
 <p align="center">
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/CoffeeApp_Prijava_Class.png">
