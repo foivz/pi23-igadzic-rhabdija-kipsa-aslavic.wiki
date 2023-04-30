@@ -291,7 +291,8 @@ Dodana funkcionalnost gdje zaposlenik ima mogućnost upravljanjem inventure. To 
 
 ### 2.14.3. Dijagram slijeda za inventuru
 <p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376424-a311b951-73fd-481a-a58b-1dfc9d235766.jpegg">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376738-d72d6bba-b048-4580-aafe-cf59c8625def.jpeg">
 </p>
+
 
 
