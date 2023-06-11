@@ -27,7 +27,7 @@ F06 | Upravljanje korisnicima | Administrator se može u bilo kojem trenutku pri
 F07 | Narudžba kupca | Kupac odabire u katalogu željeno piće koje stiže konobaru za izradu.
 F08 | Prijava manjka robe i narudžba | Glavni konobar ima mogučnost naručivanje robe koja je manjka na zalihama i ispis narudžbenice. 
 F09 | Kupnja karata za posebene događaje | Kupcima omogućujemo kupnju karata za posebene događaje 
-F10 | Rezervacija stola | Kupac se QR kodom prijavi, dobiva uvid slobodnih stolova koji se mogu rezervirati. 
+F10 | Rezervacija stola | Kupac se prijavi, dobiva uvid slobodnih stolova koji se mogu rezervirati. 
 F11 | Slanje obavijesti članskim kupcima o novim promocijama | Članski kupci će primati obavijesti o novim promocijama kafića, kako bi uvijek znali koje su aktualne promocije.
 F12 | Inventura | Administrator može provesti inventuru usporedbom prodane robe, trenutnog stanja i početnog, odnosno naručene robe. 
 
