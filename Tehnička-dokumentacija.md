@@ -297,4 +297,8 @@ Dodana funkcionalnost gdje zaposlenik ima mogućnost upravljanjem inventure. To 
 </p>
 
 
+### 3. ERA Model
+
+![ERA Model](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/ERA_Model.png)
+
 
