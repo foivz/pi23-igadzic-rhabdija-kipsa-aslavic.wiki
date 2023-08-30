@@ -257,9 +257,16 @@ Funkcionalnost dodavanje obavijesti od strane administratora. Obavijesti poprima
 
 ### 2.13.1. Dijagram aktivnosti za slanje obavijesti članskim kupcima o novim promocijama
 
+Od strane administratora
 <p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376106-7cc912eb-21e4-4fd1-870c-109da63e4c3c.jpeg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/eb2615e1-a95a-4174-9c44-ef2ae6caa9bd">
 </p>
+
+Od strane korisnika
+<p align="center">
+ <img widht="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/0d20d846-519d-47ef-90b7-b3f3121af894"
+</p>
+
 
 
 ### 2.13.2. Dijagram klasa za slanje obavijesti članskim kupcima o novim promocijama
