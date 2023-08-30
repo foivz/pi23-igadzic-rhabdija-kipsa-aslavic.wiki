@@ -283,14 +283,18 @@ Od strane korisnika
 </p>
 
 
-## 2.14. F12 - Inventura
-Dodana funkcionalnost gdje zaposlenik ima mogućnost upravljanjem inventure. To jest dodavanjem i oduzimanjem proizvoda sa skadišta. Također u skladište je uključena narudžba
+## 2.14. F12 - Administracija radnog vremena kafića
+Funkcija gdje administrator može za svaki dan vidjeti određeno radno vrijeme, također može za pojedini dan odrediti od kad do kad kafić radi.
+Uz to, korisnik ima pregled radnog vremena
 
-### 2.14.1 Dijagram aktivnosti za inventuru
+### 2.14.1 Dijagram aktivnosti za radno vrijeme
 
+Od strane administratora
 <p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376391-d9fb5b5f-738a-49e6-aa09-a070fb36a24c.jpeg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/53ff0296-eafb-4e07-bc34-0da0ff9af977">
 </p>
+Od strane korisnika
+
 
 ### 2.14.2 Dijagram klasa za inventuru
 
