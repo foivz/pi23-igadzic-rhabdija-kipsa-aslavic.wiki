@@ -294,6 +294,11 @@ Od strane administratora
  <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/53ff0296-eafb-4e07-bc34-0da0ff9af977">
 </p>
 Od strane korisnika
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/7ed91b0c-72c9-4937-bd61-b85a69524389">
+</p>
+
+
 
 
 ### 2.14.2 Dijagram klasa za inventuru
