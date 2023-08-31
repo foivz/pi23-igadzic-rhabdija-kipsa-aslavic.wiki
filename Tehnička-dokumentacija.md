@@ -220,9 +220,16 @@ Glavni konobar i administrator imaju mogućnost pregleda manjkova robe te nabave
 ## 2.11. F09 - Kupnja karata za posebne događaje
 Funkcionalnost kupnje karata se realizira kroz jednu formu, repozitorij i klasu. Na formi se odabire u tablici jedan od dostupnih događaja za koji se želi kupiti karta, te se klikom na gumb "Kupi kartu" dodaje nova karta u repozitorij karti.
 ### 2.11.1. Dijagram aktivnosti za kupnju karata za posebne događaje
+Pregled, kreiranje i mijenjanje događaja od strane administratora
 <p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramAktivnosti.jpg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/18f0786b-f23e-4505-adf6-66e6c7bb4eb9">
 </p>
+
+Pregled događaja i kupnja karata te poništavanje kupljenih karata od strane korisnika
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/f96ca8ce-6f64-4ad7-862c-28288437e825">
+</p>
+
 
 ### 2.11.2. Dijagram klasa za kupnju karata za posebne događaje
 Dodavanje događaja od strane Administratora
