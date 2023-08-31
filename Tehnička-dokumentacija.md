@@ -232,11 +232,10 @@ Pregled događaja i kupnja karata te poništavanje kupljenih karata od strane ko
 
 
 ### 2.11.2. Dijagram klasa za kupnju karata za posebne događaje
-Dodavanje događaja od strane Administratora
+
 <p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/0c4f86e8-54ba-43f3-8283-7ce9b2c25c1e">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/783f77ca-c3ba-43b3-b531-54be7856f0a0">
 </p>
-Kupnja karata i poništavanje karata od strane korisnika
 
 
 ### 2.11.3. Dijagram slijeda za kupnju karata za posebne događaje
@@ -278,13 +277,11 @@ Od strane korisnika
 </p>
 
 
-
 ### 2.13.2. Dijagram klasa za slanje obavijesti članskim kupcima o novim promocijama
 
 <p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376778-4fce3798-6437-45e9-9dc6-abbf2272d679.jpeg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/5b9d4e3b-d4f6-4f72-8fc6-e7d289564dd4">
 </p>
-
 
 ### 2.13.3. Dijagram slijeda za slanje obavijesti članskim kupcima o novim promocijama
 
@@ -311,11 +308,12 @@ Od strane korisnika
 
 
 
-### 2.14.2 Dijagram klasa za inventuru
+### 2.14.2 Dijagram klasa za radno vrijeme
 
 <p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376408-322f580a-7bca-4674-9344-c1305b2067c0.jpeg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/52ce7fd2-3c1c-47ef-832d-0f8198fb3e34">
 </p>
+
 
 ### 2.14.3. Dijagram slijeda za inventuru
 <p align="center">
