@@ -279,21 +279,21 @@ Funkcionalnost dodavanje obavijesti od strane administratora. Obavijesti poprima
 ## 2.14. F12 - Administracija radnog vremena kafića
 Funkcionalnost gdje administrator za svaki dan može odrediti od kad do kad kafić radi. Administratoru je na formi prikazano 7 dana u tjedno. Može mijenjati radno vrijeme od-do za svaki dan. Korisniku se na novoj formi prikazuje radno vrijeme.
 
-### 2.14.1 Dijagram aktivnosti za inventuru
-
+### 2.14.1 Dijagram aktivnosti za radno vrijeme kafića
+Administrator može vidjeti radno vrijeme te ga izmijeniti
 <p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376391-d9fb5b5f-738a-49e6-aa09-a070fb36a24c.jpeg">
+ <img width="100%" src="(https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/45fc68f0-7865-42c8-a7a3-b7faf0c9b78f">
+</p>
+Korisnik ima pregled radnog vremena
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/1cc65ddc-b3c6-433f-aeb5-69354d1ec324">
 </p>
 
-### 2.14.2 Dijagram klasa za inventuru
+
+### 2.14.2 Dijagram klasa za pregled radnog vremena
 
 <p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376408-322f580a-7bca-4674-9344-c1305b2067c0.jpeg">
-</p>
-
-### 2.14.3. Dijagram slijeda za inventuru
-<p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376738-d72d6bba-b048-4580-aafe-cf59c8625def.jpeg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/1fe96ccc-7819-4c1b-872d-a1fc6a24a419">
 </p>
 
 
