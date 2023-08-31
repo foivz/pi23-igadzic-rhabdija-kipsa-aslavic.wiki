@@ -263,8 +263,9 @@ Administrator ima mogućnost pregleda, dodavanja te brisanja obavijesti
 
 Korisnik ima mogućnost pregleda obavijesti
 <p align="center">
- <img width="100% src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/0e548d57-fecf-4d28-aefc-621102fb880a">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/ed8fd578-9388-47ea-8264-c4ffc0ff69eb">
 </p>
+
 
 ### 2.13.2 Dijagram klasa za slanje obavijesti članskim kupcima o novim promocijama
 <p align="center">
