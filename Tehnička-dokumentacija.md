@@ -29,7 +29,7 @@ F08 | Prijava manjka robe i narudžba | Glavni konobar ima mogučnost naručivan
 F09 | Kupnja karata za posebene događaje | Kupcima omogućujemo kupnju karata za posebene događaje 
 F10 | Rezervacija stola | Kupac se prijavi, dobiva uvid slobodnih stolova koji se mogu rezervirati. 
 F11 | Slanje obavijesti članskim kupcima o novim promocijama | Članski kupci će primati obavijesti o novim promocijama kafića, kako bi uvijek znali koje su aktualne promocije.
-F12 | Inventura | Administrator može provesti inventuru usporedbom prodane robe, trenutnog stanja i početnog, odnosno naručene robe. 
+F12 | Administracija radnog vremena kafića | Administrator može za svaki dan vidjeti i odrediti od kad do kad kafić radi te je korisnicima prikazano radno vrijeme
 
 ## 1.4 Nefunkcionalni zahtjevi 
 
@@ -220,23 +220,14 @@ Glavni konobar i administrator imaju mogućnost pregleda manjkova robe te nabave
 ## 2.11. F09 - Kupnja karata za posebne događaje
 Funkcionalnost kupnje karata se realizira kroz jednu formu, repozitorij i klasu. Na formi se odabire u tablici jedan od dostupnih događaja za koji se želi kupiti karta, te se klikom na gumb "Kupi kartu" dodaje nova karta u repozitorij karti.
 ### 2.11.1. Dijagram aktivnosti za kupnju karata za posebne događaje
-Pregled, kreiranje i mijenjanje događaja od strane administratora
 <p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/18f0786b-f23e-4505-adf6-66e6c7bb4eb9">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramAktivnosti.jpg">
 </p>
-
-Pregled događaja i kupnja karata te poništavanje kupljenih karata od strane korisnika
-<p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/f96ca8ce-6f64-4ad7-862c-28288437e825">
-</p>
-
 
 ### 2.11.2. Dijagram klasa za kupnju karata za posebne događaje
-
 <p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/783f77ca-c3ba-43b3-b531-54be7856f0a0">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramKlasa.jpg">
 </p>
-
 
 ### 2.11.3. Dijagram slijeda za kupnju karata za posebne događaje
 <p align="center">
@@ -266,22 +257,17 @@ Funkcionalnost dodavanje obavijesti od strane administratora. Obavijesti poprima
 
 ### 2.13.1. Dijagram aktivnosti za slanje obavijesti članskim kupcima o novim promocijama
 
-Od strane administratora
 <p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/eb2615e1-a95a-4174-9c44-ef2ae6caa9bd">
-</p>
-
-Od strane korisnika
-<p align="center">
- <img widht="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/0d20d846-519d-47ef-90b7-b3f3121af894"
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376106-7cc912eb-21e4-4fd1-870c-109da63e4c3c.jpeg">
 </p>
 
 
 ### 2.13.2. Dijagram klasa za slanje obavijesti članskim kupcima o novim promocijama
 
 <p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/5b9d4e3b-d4f6-4f72-8fc6-e7d289564dd4">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376778-4fce3798-6437-45e9-9dc6-abbf2272d679.jpeg">
 </p>
+
 
 ### 2.13.3. Dijagram slijeda za slanje obavijesti članskim kupcima o novim promocijama
 
@@ -291,29 +277,19 @@ Od strane korisnika
 
 
 ## 2.14. F12 - Administracija radnog vremena kafića
-Funkcija gdje administrator može za svaki dan vidjeti određeno radno vrijeme, također može za pojedini dan odrediti od kad do kad kafić radi.
-Uz to, korisnik ima pregled radnog vremena
+Funkcionalnost gdje administrator za svaki dan može odrediti od kad do kad kafić radi. Administratoru je na formi prikazano 7 dana u tjedno. Može mijenjati radno vrijeme od-do za svaki dan. Korisniku se na novoj formi prikazuje radno vrijeme.
 
-### 2.14.1 Dijagram aktivnosti za radno vrijeme
-
-Od strane administratora
-<p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/53ff0296-eafb-4e07-bc34-0da0ff9af977">
-</p>
-Od strane korisnika
-<p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/7ed91b0c-72c9-4937-bd61-b85a69524389">
-</p>
-
-
-
-
-### 2.14.2 Dijagram klasa za radno vrijeme
+### 2.14.1 Dijagram aktivnosti za inventuru
 
 <p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/52ce7fd2-3c1c-47ef-832d-0f8198fb3e34">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376391-d9fb5b5f-738a-49e6-aa09-a070fb36a24c.jpeg">
 </p>
 
+### 2.14.2 Dijagram klasa za inventuru
+
+<p align="center">
+ <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376408-322f580a-7bca-4674-9344-c1305b2067c0.jpeg">
+</p>
 
 ### 2.14.3. Dijagram slijeda za inventuru
 <p align="center">
