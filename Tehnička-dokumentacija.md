@@ -256,23 +256,19 @@ Funkcionalnost rezervacije stolaa se realizira kroz jednu formu, repozitorij i k
 Funkcionalnost dodavanje obavijesti od strane administratora. Obavijesti poprimaju atribute ime, opis te datum i vrijeme objavljivanja obavijesti te se one kao takve prikazuju administratoru te se šalju korisnicima.
 
 ### 2.13.1. Dijagram aktivnosti za slanje obavijesti članskim kupcima o novim promocijama
-
+Administrator ima mogućnost pregleda, dodavanja te brisanja obavijesti
 <p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376106-7cc912eb-21e4-4fd1-870c-109da63e4c3c.jpeg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/8b5cf92f-0fb3-4b35-9658-365639f9c1ae">
 </p>
 
-
-### 2.13.2. Dijagram klasa za slanje obavijesti članskim kupcima o novim promocijama
-
+Korisnik ima mogućnost pregleda obavijesti
 <p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376778-4fce3798-6437-45e9-9dc6-abbf2272d679.jpeg">
+ <img width="100% src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/0e548d57-fecf-4d28-aefc-621102fb880a">
 </p>
 
-
-### 2.13.3. Dijagram slijeda za slanje obavijesti članskim kupcima o novim promocijama
-
+### 2.13.2 Dijagram klasa za slanje obavijesti članskim kupcima o novim promocijama
 <p align="center">
- <img width="100%" src="https://user-images.githubusercontent.com/78971394/235376805-177c2c16-549a-419f-a510-444f60e638f9.jpeg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/348ec47a-ca19-41a4-9d15-f1f5fceb481c">
 </p>
 
 
