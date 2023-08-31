@@ -225,9 +225,12 @@ Funkcionalnost kupnje karata se realizira kroz jednu formu, repozitorij i klasu.
 </p>
 
 ### 2.11.2. Dijagram klasa za kupnju karata za posebne događaje
+Dodavanje događaja od strane Administratora
 <p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramKlasa.jpg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/0c4f86e8-54ba-43f3-8283-7ce9b2c25c1e">
 </p>
+Kupnja karata i poništavanje karata od strane korisnika
+
 
 ### 2.11.3. Dijagram slijeda za kupnju karata za posebne događaje
 <p align="center">
