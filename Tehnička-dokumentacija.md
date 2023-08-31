@@ -302,4 +302,7 @@ Korisnik ima pregled radnog vremena
 
 ![ERA Model](https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/ERA_Model.png)
 
-
+## 3. ERA MODEL (Update)
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/a2f3b002-b39b-487b-8c74-cd5eee3705c6">
+</p>
