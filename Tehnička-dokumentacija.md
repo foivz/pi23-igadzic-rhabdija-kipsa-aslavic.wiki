@@ -218,21 +218,25 @@ Glavni konobar i administrator imaju mogućnost pregleda manjkova robe te nabave
 </p>
 
 ## 2.11. F09 - Kupnja karata za posebne događaje
-Funkcionalnost kupnje karata se realizira kroz jednu formu, repozitorij i klasu. Na formi se odabire u tablici jedan od dostupnih događaja za koji se želi kupiti karta, te se klikom na gumb "Kupi kartu" dodaje nova karta u repozitorij karti.
+Funkcionalnost gdje administrator ima mogućnost dodavanja, brisanja i mijenjanja događaja. Dok korisnik kupuje karte istih te ima mogućnost poništavanja karti.
+
 ### 2.11.1. Dijagram aktivnosti za kupnju karata za posebne događaje
+
+Od strane administratora
 <p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramAktivnosti.jpg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/d2f35991-a4d5-4ee6-b393-0969d7440122">
 </p>
+
+Od strane korisnika koji može kupovati karte za određene događaje
+<p align="center">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/d2317925-400c-4243-aa3b-c7e74b07633e">
+
 
 ### 2.11.2. Dijagram klasa za kupnju karata za posebne događaje
 <p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramKlasa.jpg">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/edffac37-c99c-4a86-9024-8048dfdc3d32">
 </p>
 
-### 2.11.3. Dijagram slijeda za kupnju karata za posebne događaje
-<p align="center">
- <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/blob/master/Documentation/KupnjaKarataDijagramSlijeda.jpg">
-</p>
 
 ## 2.12. F10 - Rezervacija stola
 Funkcionalnost rezervacije stolaa se realizira kroz jednu formu, repozitorij i klasu. Na formi se odabire u tablici jedan od dostupnih stolova za koji se želi uzeti rezervacija, te se klikom na gumb "Rezerviraj stol" mijenja status stola iz "dostupno" u "rezervirano".
