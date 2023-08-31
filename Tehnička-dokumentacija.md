@@ -282,7 +282,7 @@ Funkcionalnost gdje administrator za svaki dan može odrediti od kad do kad kafi
 ### 2.14.1 Dijagram aktivnosti za radno vrijeme kafića
 Administrator može vidjeti radno vrijeme te ga izmijeniti
 <p align="center">
- <img width="100%" src="(https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/45fc68f0-7865-42c8-a7a3-b7faf0c9b78f">
+ <img width="100%" src="https://github.com/foivz/pi23-igadzic-rhabdija-kipsa-aslavic/assets/78971394/45fc68f0-7865-42c8-a7a3-b7faf0c9b78f">
 </p>
 Korisnik ima pregled radnog vremena
 <p align="center">
